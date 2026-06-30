@@ -1,0 +1,161 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+body{
+    font-family:"poppins",sans-serif;
+}
+.text-break{
+    display: block;
+}
+main{
+    background-image: url("./iassets/banner/Group\ 1000001771.jpg")  ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+header{
+    padding:20px 15px;
+        
+}
+.container{
+    max-width: 1125px;
+    margin:auto;
+    
+}
+.header-wrapper{
+    
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container>.header-wrapper >nav{
+    display:flex;
+    gap:35px;
+}
+.header-wrapper>nav a{
+    font-size: 16px;
+    text-decoration:none;
+    color: white;
+}
+.heder-wrapper>img{
+    height:30px;
+    width:113px;
+}
+/*Banner*/
+.banner-wrapper>h1{
+    font-size:50px;
+        
+}
+.banner-wrapper{
+   
+    text-align: center;
+    color:#ffff;
+    padding:100px 0px;
+}
+.banner-wrapper>p{
+    margin:65px 0px 75px 0px;
+}
+.banner-wrapper>a{
+    color: white;
+    background-color:#231A36;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    padding: 20px 30px;
+    text-decoration:none;
+    border-radius:26px;
+    
+    
+}
+/*clients*/
+.clients{
+    padding:30px 0px;
+}
+
+.clients>.container>h5{
+    text-align: center;
+    margin-bottom:30px;
+}
+.clients-wrapper{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap:wrap;
+    
+
+}
+.clients-wrapper>div{
+    text-align: center;
+}
+/*Solutions*/
+.solutions{
+    background-color:#EBEBEB;
+}
+.sec-heading{
+    
+    margin:0px 0px;
+    text-align:center;
+    padding-top:30px;
+    padding-bottom:80px;
+
+}
+.sec-heading>h3{
+    font-size:40px;
+    font-weight:600;
+    margin:20px 0p;
+    
+}
+.sec-heading>p{
+    color:#426666;
+    font-size:16px;
+    font-weight:400;
+    line-height:28px;
+}
+/* solution-start */
+  
+}
+    
+    
+
+
+/* solution-end */
+@media only screen and (min-width:1200px){
+    .text-break{
+      display: block;
+    }
+    .banner-wrapper h1{
+        font-size: 94px;
+        font-weight: 700px;
+        line-height: 108px;
+    }
+    .banner-wrapper p{
+
+        font-size: 16px;
+        font-weight:400px;
+        line-height: 30px;
+    }
+}
+@media only screen and (max-width:760px){
+    .clients-wrapper>div{
+        width:33.3%;
+        text-align: center;
+    }
+}
+@media only screen and (max-width:576px){
+    .header-wrapper{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .header-wrapper>nav{
+        gap: 100px;
+        
+        align-items: center;
+        
+    }
+
+}
